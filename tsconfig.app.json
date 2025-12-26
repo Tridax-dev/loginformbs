@@ -1,11 +1,11 @@
 {
   "compilerOptions": {
-       "baseUrl": ".",
-       "ignoreDeprecations": "6.0",
+    "baseUrl": ".",
+    // Remove ignoreDeprecations entirely to avoid TS5103 errors
+    // "ignoreDeprecations": "5.0",
+
     "paths": {
-      "@/*": [
-        "./src/*"
-      ]
+      "@/*": ["./src/*"]
     },
     "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo",
     "target": "ES2022",
